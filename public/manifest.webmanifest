@@ -1,0 +1,11 @@
+{
+  "name": "OmniNode · Cyfrowa Tarcza",
+  "short_name": "OmniNode",
+  "description": "Offline-first komunikacja kryzysowa: mesh LoRa/BLE, zgłoszenia, alerty Sztabu",
+  "start_url": "/#citizen",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "lang": "pl",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

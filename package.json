@@ -1,0 +1,51 @@
+{
+  "name": "omninode",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "OmniNode (Cyfrowa Tarcza, BHL 2026) — offline-first crisis communication: OMNI-BIN-v1 protocol, LoRa/BLE mesh router, citizen app, Command Center and live mesh visualizer",
+  "scripts": {
+    "dev": "vite",
+    "server": "tsx watch server/index.ts",
+    "server:start": "tsx server/index.ts",
+    "dev:all": "concurrently -k -n mesh,web -c yellow,cyan \"npm:server\" \"npm:dev\"",
+    "build": "npm run typecheck && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.node.json",
+    "test": "tsx --test \"src/protocol/__tests__/*.test.ts\" \"src/db/__tests__/*.test.ts\" \"server/__tests__/*.test.ts\" \"src/network/__tests__/*.test.ts\"",
+    "test:protocol": "tsx --test \"src/protocol/__tests__/*.test.ts\" \"src/db/__tests__/*.test.ts\"",
+    "test:network": "tsx --test \"server/__tests__/*.test.ts\" \"src/network/__tests__/*.test.ts\"",
+    "dev:http": "vite --mode http",
+    "cert": "node scripts/make-cert.mjs"
+  },
+  "dependencies": {
+    "dexie": "^4.0.11",
+    "html5-qrcode": "^2.3.8",
+    "lucide-react": "^1.88.0",
+    "maplibre-gl": "^5.6.0",
+    "qrcode.react": "^4.2.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tweetnacl": "^1.0.3",
+    "tweetnacl-util": "^0.15.1",
+    "ws": "^8.18.0"
+  },
+  "optionalDependencies": {
+    "serialport": "^13.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/geojson": "^7946.0.16",
+    "@types/node": "^24.0.0",
+    "@types/react": "^18.3.32",
+    "@types/react-dom": "^18.3.7",
+    "@types/ws": "^8.18.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "concurrently": "^9.1.0",
+    "fake-indexeddb": "^6.0.0",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.20.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  }
+}

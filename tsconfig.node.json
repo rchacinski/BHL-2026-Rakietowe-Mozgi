@@ -1,0 +1,30 @@
+{
+  // Node side: mesh router (server/), unit + integration tests, Vite config.
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    "skipLibCheck": true,
+    "isolatedModules": true,
+    "verbatimModuleSyntax": true,
+    "esModuleInterop": true,
+    "noEmit": true,
+    "types": ["node"]
+  },
+  "include": [
+    "server",
+    "src/shared",
+    "src/protocol",
+    "src/db",
+    "src/network",
+    "src/test",
+    "src/components/visualizer/demoTopology.ts",
+    "src/components/visualizer/geo.ts",
+    "vite.config.ts"
+  ]
+}

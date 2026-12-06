@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- OmniNode: jeden węzeł połączony we wszystkich kierunkach z siatką sąsiadów (mesh). -->
+  <rect width="512" height="512" rx="96" fill="#000"/>
+  <polygon points="256,96 394.6,176 394.6,336 256,416 117.4,336 117.4,176" fill="none" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="10" stroke-linejoin="round"/>
+  <g stroke="#ef4444" stroke-width="14" stroke-linecap="round">
+    <line x1="256" y1="256" x2="256" y2="96"/>
+    <line x1="256" y1="256" x2="394.6" y2="176"/>
+    <line x1="256" y1="256" x2="394.6" y2="336"/>
+    <line x1="256" y1="256" x2="256" y2="416"/>
+    <line x1="256" y1="256" x2="117.4" y2="336"/>
+    <line x1="256" y1="256" x2="117.4" y2="176"/>
+  </g>
+  <g fill="#22d3ee" stroke="#000" stroke-width="10">
+    <circle cx="256" cy="96" r="32"/>
+    <circle cx="394.6" cy="176" r="32"/>
+    <circle cx="394.6" cy="336" r="32"/>
+    <circle cx="256" cy="416" r="32"/>
+    <circle cx="117.4" cy="336" r="32"/>
+    <circle cx="117.4" cy="176" r="32"/>
+  </g>
+  <circle cx="256" cy="256" r="56" fill="#ef4444" stroke="#000" stroke-width="12"/>
+  <circle cx="256" cy="256" r="18" fill="#fbbf24"/>
+</svg>
